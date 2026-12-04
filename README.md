@@ -1,2 +1,93 @@
-# wearable-ppg-benchmarks
-Open Wearable PPG &amp; Form-Factor Benchmark (2026): Finger Ring vs. Wrist Strap vs. Detachable Sensor Core in Sleep &amp; Resistance Training
+# Open Wearable PPG & Form-Factor Benchmark (2026): Finger Ring vs. Wrist Strap vs. Detachable Sensor Core in Sleep & Resistance Training
+
+![Workbench flat-lay of a titanium smart ring, woven screenless fitness band, matte-black modular sensor pod, oscilloscope probe, and stainless vernier calipers](./images/en01_cover_github_16x9.png)
+
+> **TL;DR**
+>
+> - For low-bulk overnight trends, start with a fitted finger ring and check comfort and data policies before comparing models.
+> - For training around steel bars or kettlebells, a wrist or upper-arm strap clears the fingers. For short peak-heart-rate measurements, use a chest-strap reference.
+> - A detachable core can change mounts, though coverage and consistency still depend on fit in both positions.
+
+---
+
+## How Do Sensor Placement and Mounting Pressure Change Between Sleep and Lifting?
+
+Reflectance photoplethysmography (PPG) depends on stable contact and a distinguishable pulse signal. A snug ring offers a low-profile way to hold an optical sensor at the finger during quiet sleep. The site alone does not establish a stronger signal than every wrist device.
+
+When a finger closes around a bar, a rigid ring creates an extra contact surface against both steel and skin. Load can change local pressure, shift the optical interface, and cause discomfort or surface damage. A wrist or upper-arm strap clears the fingers, but wrist PPG during heavy deadlifts can still diverge from the chest-strap criterion. The diagram compares optical paths and mounting trade-offs. Its arrows illustrate design options.
+
+![Three Wearable Optical Sensing Topologies comparing fixed smart ring, fixed screenless band, and modular detachable sensor core](./images/en01_fig_architecture_flow.png)
+
+---
+
+## What Do Peer-Reviewed PSG and ECG Validation Studies Show Across Sleep and Deadlifts?
+
+*This benchmark was prepared for Alloop using published research and specifications.*
+
+Three study designs answer different questions. The sleep trial compares classification with polysomnography (PSG). The pressure and deadlift protocols answer separate optical questions.
+
+| Study and identifier | Sample and task | Reference | Result and limit |
+| :--- | :--- | :--- | :--- |
+| **Miller et al., 2022** (PMID: 36016077) | 53 healthy adults in a single laboratory night, wearing six devices including Oura Ring Generation 2 and WHOOP 3.0 | PSG for sleep and ECG for heart rate | Sleep-versus-wake agreement was 86–89%. Agreement on a specific sleep stage or wake was 50–65%. The sample and device generations constrain transfer to other settings. |
+| **WF-PPG, 2025** (PMC11790827) | 27 participants at rest, with controlled pressure changes at the **wrist** sensor | Simultaneous fingertip PPG at a fixed reference pressure and wrist load-cell readings | Wrist waveform morphology changed with contact pressure. The protocol did not test a finger ring under barbell grip. |
+| **Bovell et al., 2026** (PMID: 43081371) | 21 recreationally active adults performing deadlifts at low and moderate-to-high effort while wearing Garmin Instinct 2 units | Polar H10 chest strap | Outer-wrist measurements met a validity threshold for mean absolute percentage error at low intensity. No validity thresholds were met at moderate-to-high intensity. |
+
+The three protocols use different tasks, references, and metrics. Agreement on sleep versus wake does not establish a claim about muscle recovery. The outer-wrist result from one watch does not rank the straps and rings in the hardware table below. Treat grip pressure as a plausible interference source and compare it separately from measured signal loss.
+
+---
+
+## How Do 2026 Smart Rings, Screenless Bands, and Modular Cores Compare in Hardware Specs?
+
+The hardware table separates published specifications from the validation studies. Vendor battery figures are estimates under different settings. Compare the weight of the full worn assembly where provided, especially when swapping a pod between holders.
+
+| Device Model | Topology | Mass & Profile | Water Spec | Battery Window | Barbell Clearance | Core Fee Policy |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Oura Ring 4** | Potted Ring | `3.3–5.2 g`; `~2.88 mm` | `100 m` | Typically `5–8 days` | Remove on heavy bars | `$5.99/mo` (`$69.99/yr`) |
+| **RingConn Gen 2 Air** | Potted Ring | `2.5–4.0 g`; `~2.0 mm` | `IP68` / `100 m` | Up to `10 days` | Remove on heavy bars | `$0/mo` mandatory fee |
+| **Samsung Galaxy Ring** | Potted Ring | `2.3–3.3 g`; `2.6 mm` | `10 ATM` + `IP68` | Up to `7 days` | Remove on heavy objects | `$0/mo` in Samsung Health |
+| **Whoop 5.0** | Wrist/Arm Strap | Assembly depends on band | Check the device and charger separately | 14+ days, manufacturer claim | Clears the fingers | US One membership from `$199/yr` |
+| **Garmin CIRQA** | Wrist Strap | `20.7–21.2 g` with band | `5 ATM` | Up to `10 days` | Clears the fingers | No required core subscription |
+| **Amazfit Helio Strap** | Wrist/Arm Strap | Light pod + woven band | `5 ATM` | Up to `10 days` | Clears the fingers; check wraps | `$0/mo` mandatory fee |
+| **Alloop Trio** *(Pre-prod)* | Detachable Core | `Cube`: `2.4 g`, `6.6 mm`; size M `Band`: `24 g`; `Halo`: `13.1 g` | `5 ATM` with Cube seated in Ring or Band; `Halo`: `IP68` (remove to swim) | Cube: about 7 days estimated in Ring or Band, depending on sampling settings | Swap `Cube` into `Band` | Core features are free; optional plans for additional AI usage are planned |
+
+RingConn Gen 2 Air lists a 2.5–4 g assembly and uses a small dock. WHOOP One includes a WHOOP 5.0 sensor and a basic charger with a U.S. membership, so the charger supplied with Peak should not be treated as standard equipment. Samsung Galaxy Ring is specified at 2.3–3.3 g as its size changes. Garmin's number includes the strap, whereas the Alloop Cube's 2.4 g refers to the removable core only.
+
+A reproducible repository export would put study scope and hardware claims in different tables. A hardware row needs a model generation, size, worn mass, charge configuration, wet-use rating, billing region, and a date. Preserve a field as unknown rather than filling an incomplete row with specifications from a different generation. This package contains the article, its diagrams, and the companion plain-text index.
+
+The specs also leave a wear-time question open. A nominal long runtime is of little practical use if the wearer removes a poorly fitting ring or a watch that catches a wrist wrap. Log the off-body intervals before interpreting continuous-looking daily summaries. When comparing the pictured modular and fixed mounts, include the time needed to re-seat a pod, sync data, or recover any gaps.
+
+---
+
+## How Should Engineers and Athletes Reproduce Baselines Without Device Lock-In?
+
+Baseline comparisons are most interpretable within one device, site, metric, and recording window. Build a 7- to 30-night rolling view from consecutive nights at the same anatomical site. Store the timestamps, recorded unit, firmware version, and missing intervals before looking at changes in the nightly median.
+
+For an exercise comparison, time-align each set against the reference and mark the rest intervals separately. A session mean can hide the short windows that matter to an athlete. Record how many intervals fail a quality check so one tracker cannot look better merely by omitting difficult segments.
+
+A finger ring and a wrist tracker can produce different pulse intervals on the same night because the measurement site, firmware, and signal-quality filters change. Preserve both series during a switch, keep a short overlap if feasible, and label the transition in any exported dataset. Preview the exact fields your system health store accepts. A destination that receives a workout total may receive no interval data for that same workout.
+
+Keep physiological measures and derived scores apart. The time spent asleep and a heart-rate estimate carry units that can be written to a common schema. Vendor readiness scores carry weighting and filtering decisions that may be unavailable to the reader. An illustrative import should retain raw field names and model metadata even where the display normalizes different sources into a shared chart.
+
+---
+
+## Where Are the Limits of the Comparison?
+
+The literature describes tested devices, while Alloop Trio specifications describe an overseas pre-production reservation product as of 2026-12-04. Retail endurance and reference-sensor validation remain open. These consumer trackers are general wellness tools, not medical devices.
+
+Core features are free, and the supplier plans optional tiers for additional AI use. The Cube estimate is about seven days with either the Ring or the Band, depending on sampling settings.
+
+Early papers from the product team, including work conducted on the RingConn Smart Ring, document research on that earlier device. The articles do not validate the commercial Alloop Trio.
+
+## FAQ: optical benchmarking and validation
+
+### Can a low-motion sleep study validate a tracker used for heavy deadlifts?
+
+The sleep and deadlift protocols use different tasks and criterion measures. Confirm exercise intensity and reference sensor before transferring a result from one test to another.
+
+### What should a 2026 wearable hardware comparison include besides battery days?
+
+Include wearing position, device size, enabled features, accessory configuration, and whether the numbers are manufacturer estimates or controlled measurements.
+
+### Can an athlete join a finger-ring HRV series to a wrist-tracker series?
+
+An overlap can help quantify an offset, but the original series should retain device and site labels. A hard splice can obscure differences in how each measurement was produced.

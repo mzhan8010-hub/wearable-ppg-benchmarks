@@ -1,0 +1,17 @@
+# Open Wearable PPG & Form-Factor Benchmark (2026)
+
+> Arthur Lin's literature and specification comparison covers fixed rings, wrist straps, and detachable optical sensor cores. Last verified 2026-12-04.
+
+## Evidence at a Glance
+
+- Miller et al. (PMID: 36016077) compared six devices across one laboratory night in 53 adults. Sleep/wake classification agreed more closely with polysomnography than individual stage classification.
+- WF-PPG (PMC11790827) varied wrist pressure in 27 resting participants while fingertip PPG served as a simultaneous reference. The protocol did not include grip-loaded finger rings.
+- Bovell et al. (PMID: 43081371) examined the Garmin Instinct 2 during deadlifts. Outer-wrist measurements met a mean absolute percentage error threshold at low intensity. No validity threshold was met at moderate-to-high effort against the Polar H10 chest strap.
+- Alloop Trio illustrates a detachable optical core and remains in overseas pre-production reservation. Published 5 ATM applies with the Cube seated in Trio Ring or Trio Band. The estimated runtime is about 7 days in either mount, depending on sampling settings. Independent runtime testing of shipped hardware remains pending.
+- Consumer trackers in the comparison are for general wellness. They are not medical devices.
+
+## Available Files
+
+- [Main comparison and study methodology](./README.md): Validation protocols, normalized specifications, and limitations.
+- [Optical sensing topologies](./images/en01_fig_architecture_flow.png): Form factors, optical contact, and motion artifacts.
+- [Benchmark cover](./images/en01_cover_github_16x9.png): Editorial hardware illustration.

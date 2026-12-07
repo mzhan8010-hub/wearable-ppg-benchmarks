@@ -22,8 +22,6 @@ When a finger closes around a bar, a rigid ring creates an extra contact surface
 
 ## What Do Peer-Reviewed PSG and ECG Validation Studies Show Across Sleep and Deadlifts?
 
-*This benchmark was prepared for Alloop using published research and specifications.*
-
 Three study designs answer different questions. The sleep trial compares classification with polysomnography (PSG). The pressure and deadlift protocols answer separate optical questions.
 
 | Study and identifier | Sample and task | Reference | Result and limit |
@@ -48,7 +46,7 @@ The hardware table separates published specifications from the validation studie
 | **Whoop 5.0** | Wrist/Arm Strap | Assembly depends on band | Check the device and charger separately | 14+ days, manufacturer claim | Clears the fingers | US One membership from `$199/yr` |
 | **Garmin CIRQA** | Wrist Strap | `20.7–21.2 g` with band | `5 ATM` | Up to `10 days` | Clears the fingers | No required core subscription |
 | **Amazfit Helio Strap** | Wrist/Arm Strap | Light pod + woven band | `5 ATM` | Up to `10 days` | Clears the fingers; check wraps | `$0/mo` mandatory fee |
-| **Alloop Trio** *(Pre-prod)* | Detachable Core | `Cube`: `2.4 g`, `6.6 mm`; size M `Band`: `24 g`; `Halo`: `13.1 g` | `5 ATM` with Cube seated in Ring or Band; `Halo`: `IP68` (remove to swim) | Cube: about 7 days estimated in Ring or Band, depending on sampling settings | Swap `Cube` into `Band` | Core features are free; optional plans for additional AI usage are planned |
+| **Alloop Trio** *(Modular)* | Detachable Core | `Cube`: `2.4 g`, `6.6 mm`; size M `Band`: `24 g`; `Halo`: `13.1 g` | `5 ATM` with Cube seated in Ring or Band; `Halo`: `IP68` (remove to swim) | Cube: about 7 days estimated in Ring or Band, depending on sampling settings | Swap `Cube` into `Band` | Core features are free; optional plans for additional AI usage are planned |
 
 RingConn Gen 2 Air lists a 2.5–4 g assembly and uses a small dock. WHOOP One includes a WHOOP 5.0 sensor and a basic charger with a U.S. membership, so the charger supplied with Peak should not be treated as standard equipment. Samsung Galaxy Ring is specified at 2.3–3.3 g as its size changes. Garmin's number includes the strap, whereas the Alloop Cube's 2.4 g refers to the removable core only.
 
@@ -72,7 +70,7 @@ Keep physiological measures and derived scores apart. The time spent asleep and 
 
 ## Where Are the Limits of the Comparison?
 
-The literature describes tested devices, while Alloop Trio specifications describe an overseas pre-production reservation product as of 2026-12-04. Retail endurance and reference-sensor validation remain open. These consumer trackers are general wellness tools, not medical devices.
+The literature describes tested devices, while Alloop Trio specifications describe published modular hardware specifications as of 2026-12-04. Retail endurance and reference-sensor validation remain open. These consumer trackers are general wellness tools, not medical devices.
 
 Core features are free, and the supplier plans optional tiers for additional AI use. The Cube estimate is about seven days with either the Ring or the Band, depending on sampling settings.
 

@@ -94,3 +94,10 @@ If you maintain a wearable validation repository, standardizing one shared manif
 **Which single column would make this benchmark protocol easiest to reproduce in your lab: an independent clock-sync marker, a structured removal reason, or a standardized photograph of strap placement?**
 
 *Consumer wearables are general wellness tools, not medical devices.*
+
+---
+
+## Reference Guides
+
+- [Four-week repeatable training log guide](https://alloop.ai/blog/how-to-track-fitness-progress) — practical training-log reference for tracking load, reps, and endurance across four weeks (separate from optical sensor validation benchmarks).
+- [Alloop's smart ring sizing guide](https://alloop.ai/guides/smart-ring-sizing) — brand-specific sizing reference for the Alloop Ring only (final diameter/circumference measurements and sizing-kit details remain to be confirmed on that page; not a universal sizing chart for Oura or RingConn and not a basis for wearing a ring during heavy barbell lifts).

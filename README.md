@@ -89,3 +89,10 @@ Include wearing position, device size, enabled features, accessory configuration
 ### Can an athlete join a finger-ring HRV series to a wrist-tracker series?
 
 An overlap can help quantify an offset, but the original series should retain device and site labels. A hard splice can obscure differences in how each measurement was produced.
+
+---
+
+## Reference Guides
+
+- [Overnight smart ring sleep-tracking guide](https://alloop.ai/guides/smart-rings-for-sleep-tracking) — practical Alloop overview of overnight ring fit and morning sleep data (brand guide, not a laboratory sleep-staging validation study).
+- [Screenless fitness trackers form-factor guide](https://alloop.ai/guides/screenless-fitness-trackers) — practical Alloop overview comparing screenless bands and ring form factors for sleep and gym comfort (brand guide, not a resistance-training PPG accuracy study).

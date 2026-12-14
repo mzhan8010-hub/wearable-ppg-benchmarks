@@ -1,7 +1,5 @@
 # Check a weekly wearable CSV for missing days before calculating averages
 
-*This Alloop project uses synthetic data throughout the example. Updated December 14, 2026.*
-
 **In short, seven rows can describe five observed days.** The example includes an extra Sunday from the preceding week, skips Wednesday and leaves Thursday’s step count blank. Dividing a weekly total by seven would quietly turn missing observations into low-activity days.
 
 This small command-line tool checks one local CSV. It uses the Python standard library, accepts one source and one person per file, and prints a JSON report. It sends no data anywhere.

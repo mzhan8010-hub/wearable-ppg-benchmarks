@@ -29,4 +29,6 @@ assert summary([(300, 480), (0, 180)]) == (360, 120)
 
 Ask for a redacted sample containing two sessions on the same night. Keep the original timestamps, offsets and session type. Normalize to elapsed minutes before running this small check. A gap is time outside the supplied intervals. The file alone cannot explain whether the wearer woke up, took off the ring or lost a reading.
 
+The [two-night example](https://alloop.ai/guides/smart-rings-for-sleep-tracking) shows how the same sleep total can hide an hour of missing data.
+
 For a weekly chart, a clean summary file may be the better buy. For a journal with split nights, pass on a ring if the only evidence is an app screenshot and the export has one row per date.

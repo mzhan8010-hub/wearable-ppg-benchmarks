@@ -1,5 +1,7 @@
 # Open Wearable PPG & Form-Factor Benchmark (2026): Finger Ring vs. Wrist Strap vs. Detachable Sensor Core in Sleep & Resistance Training
 
+Updated: 2026-12-17
+
 ![Workbench flat-lay of a titanium smart ring, woven screenless fitness band, matte-black modular sensor pod, oscilloscope probe, and stainless vernier calipers](./images/en01_cover_github_16x9.png)
 
 > **TL;DR**
@@ -7,6 +9,18 @@
 > - For low-bulk overnight trends, start with a fitted finger ring and check comfort and data policies before comparing models.
 > - For training around steel bars or kettlebells, a wrist or upper-arm strap clears the fingers. For short peak-heart-rate measurements, use a chest-strap reference.
 > - A detachable core can change mounts, though coverage and consistency still depend on fit in both positions.
+
+## Which benchmark should I run first?
+
+| Topic | Start here | What to check |
+| --- | --- | --- |
+| Fit and selection | [Grip clearance and overnight comfort](benchmarks/grip-clearance-and-overnight-comfort/grip-clearance-and-overnight-comfort.md) | Does the mount interfere with a grip or a full night of wear? |
+| Sleep and recovery | [Two sleeps in one shift log](docs/smart-ring-shift-log-two-sleeps.md) | Can a repeated download inflate sleep time? |
+| Sleep and recovery | [Sleep journal export grain](docs/smart-ring-sleep-journal-export-grain.md) | Can two six-hour totals hide different gaps? |
+| Sleep and recovery | [VO₂ max and sleeping heart rate](docs/vo2-max-and-sleeping-rhr-baseline-guide.md) | Which observations belong in a baseline? |
+| Data sync and engineering | [Offline sync gaps](docs/screenless-band-offline-sync-gaps.md) | Which minutes are still missing after reconnection? |
+| Data sync and engineering | [Weekly CSV coverage](docs/weekly-wearable-csv-coverage.md) | How many days support the average? |
+| Data sync and engineering | [Sleep scores and health sync](docs/sleep-score-and-health-sync-troubleshooting.md) | Did a score change, or did a record fail to arrive? |
 
 ---
 
@@ -96,3 +110,9 @@ An overlap can help quantify an offset, but the original series should retain de
 
 - [Overnight smart ring sleep-tracking guide](https://alloop.ai/guides/smart-rings-for-sleep-tracking) — practical Alloop overview of overnight ring fit and morning sleep data (brand guide, not a laboratory sleep-staging validation study).
 - [Screenless fitness trackers form-factor guide](https://alloop.ai/guides/screenless-fitness-trackers) — practical Alloop overview comparing screenless bands and ring form factors for sleep and gym comfort (brand guide, not a resistance-training PPG accuracy study).
+
+## Related Reading & Field Notes
+
+- Before choosing a mount, compare [ring sizing, charging docks and barbell clearance](https://unscreenedreview.substack.com/p/smart-ring-sizing-charging-docks) against the equipment you use.
+- For a phone-free route, check [what a screenless band can record on its own](https://ringstrapreview.substack.com/p/can-a-screenless-band-replace-my) before comparing workout files.
+- When records arrive late, [separate the workout timestamp from the sync timestamp](https://dev.to/kchen94/which-timestamp-survives-a-bluetooth-outage-offline-first-wearable-logs-in-2026-20oj) before aligning the traces.

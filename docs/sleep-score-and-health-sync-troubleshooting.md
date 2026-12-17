@@ -154,3 +154,5 @@ def diagnose_sync_gaps(sleep_rows, hrv_rows, min_hours=3.0):
 ## 5. Non-Medical Boundary
 
 Consumer wearable sleep scores, efficiency percentages, HRV trends, and aggregated Dashboard metrics (including BioAge, Sleep, Recovery, Activity, and Nutrition summaries in apps such as Alloop) are **consumer wellness summaries**, not medical scores, clinical polysomnography substitutes, or diagnostic tools. Persistent insomnia, excessive daytime sleepiness, or suspected sleep-disordered breathing should be evaluated by a qualified healthcare professional.
+
+Before averaging daily step counts from the same export, [check weekly CSV coverage](weekly-wearable-csv-coverage.md) to distinguish a recorded zero from a missing day.

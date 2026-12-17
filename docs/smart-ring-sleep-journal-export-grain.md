@@ -1,5 +1,7 @@
 # Choosing a smart ring for a local sleep journal? Test the export grain
 
+Updated: 2026-12-17
+
 If you only chart nightly totals, choose a ring whose export gives you a date, a duration and a unit. If you want to locate a two-hour break in the middle of a night, ask for interval boundaries before buying. Both files below add up to six hours.
 
 ## What disappears in the daily rollup?
@@ -32,3 +34,5 @@ Ask for a redacted sample containing two sessions on the same night. Keep the or
 The [two-night example](https://alloop.ai/guides/smart-rings-for-sleep-tracking) shows how the same sleep total can hide an hour of missing data.
 
 For a weekly chart, a clean summary file may be the better buy. For a journal with split nights, pass on a ring if the only evidence is an app screenshot and the export has one row per date.
+
+If your journal imports the same afternoon sleep twice, [replay a two-sleep shift log](smart-ring-shift-log-two-sleeps.md) to check how session IDs affect the total.

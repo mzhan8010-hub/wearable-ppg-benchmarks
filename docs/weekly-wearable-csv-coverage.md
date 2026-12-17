@@ -1,5 +1,7 @@
 # Check a weekly wearable CSV for missing days before calculating averages
 
+Updated: 2026-12-17
+
 **In short, seven rows can describe five observed days.** The example includes an extra Sunday from the preceding week, skips Wednesday and leaves Thursday’s step count blank. Dividing a weekly total by seven would quietly turn missing observations into low-activity days.
 
 This small command-line tool checks one local CSV. It uses the Python standard library, accepts one source and one person per file, and prints a JSON report. It sends no data anywhere.
@@ -47,3 +49,15 @@ Create a separate working copy with exactly two columns named `date,steps`. Use 
 [Python’s CSV reader](https://docs.python.org/3/library/csv.html) handles quoted fields. [Calendar date arithmetic](https://docs.python.org/3/library/datetime.html) builds seven consecutive dates, including weeks that cross a month or year boundary. Use a finished week so the tool won’t flag tomorrow’s missing row.
 
 Keep real exports out of a public repository. To report a bug, reproduce it with invented counts and dates. A week with 7 numeric values can pass this check without a single day of confirmed wear. It says nothing about the sensor’s accuracy or whether the device stayed on all day.
+
+## FAQ
+
+### Should a recorded zero count toward coverage?
+
+Yes. December 8 has a numeric count. Keep it in the coverage calculation and check wear time separately.
+
+### Can I label the five-day mean a weekly average?
+
+Report it as the mean of five observed days. Check the absent date and the blank field before comparing it with a full week.
+
+If the source shows a day that the export lacks, check the [app sync settings](https://alloop.ai/support/app) and follow the [health sync troubleshooting steps](sleep-score-and-health-sync-troubleshooting.md) to locate the missing record.

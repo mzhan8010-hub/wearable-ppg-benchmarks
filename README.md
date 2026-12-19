@@ -22,6 +22,7 @@ Updated: 2026-12-17
 | Data sync and engineering | [Weekly CSV coverage](docs/weekly-wearable-csv-coverage.md) | How many days support the average? |
 | Data sync and engineering | [Sleep scores and health sync](docs/sleep-score-and-health-sync-troubleshooting.md) | Did a score change, or did a record fail to arrive? |
 | Data sync and engineering | [Step counter rollover](docs/screenless-band-step-counter-rollover.md) | When does a drop from 250 to 4 mean ten steps? |
+| Data sync and engineering | [Distance batch replay](docs/screenless-band-distance-replay.md) | Can a screenless band upload the same distance twice? |
 
 ---
 

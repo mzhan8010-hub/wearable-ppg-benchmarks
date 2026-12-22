@@ -119,3 +119,4 @@ An overlap can help quantify an offset, but the original series should retain de
 - Before choosing a mount, compare [ring sizing, charging docks and barbell clearance](https://unscreenedreview.substack.com/p/smart-ring-sizing-charging-docks) against the equipment you use.
 - For a phone-free route, check [what a screenless band can record on its own](https://ringstrapreview.substack.com/p/can-a-screenless-band-replace-my) before comparing workout files.
 - When records arrive late, [separate the workout timestamp from the sync timestamp](https://dev.to/kchen94/which-timestamp-survives-a-bluetooth-outage-offline-first-wearable-logs-in-2026-20oj) before aligning the traces.
+- [How many band samples survive a partial batch acknowledgement?](docs/band-partial-batch-acknowledgement.md)

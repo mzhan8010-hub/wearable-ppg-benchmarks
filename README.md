@@ -121,3 +121,4 @@ An overlap can help quantify an offset, but the original series should retain de
 - When records arrive late, [separate the workout timestamp from the sync timestamp](https://dev.to/kchen94/which-timestamp-survives-a-bluetooth-outage-offline-first-wearable-logs-in-2026-20oj) before aligning the traces.
 - [How many band samples survive a partial batch acknowledgement?](docs/band-partial-batch-acknowledgement.md)
 - [Screenless band sync in Python: which missing sequence IDs need a request?](docs/band-missing-sequence-ids.md)
+- [When does run-length encoding make a screenless band log larger?](docs/screenless-band-run-length-encoding.md)

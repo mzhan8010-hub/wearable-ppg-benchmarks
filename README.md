@@ -122,3 +122,4 @@ An overlap can help quantify an offset, but the original series should retain de
 - [How many band samples survive a partial batch acknowledgement?](docs/band-partial-batch-acknowledgement.md)
 - [Screenless band sync in Python: which missing sequence IDs need a request?](docs/band-missing-sequence-ids.md)
 - [When does run-length encoding make a screenless band log larger?](docs/screenless-band-run-length-encoding.md)
+- [A screenless band sent record 44. Can the importer safely resume at 45?](docs/screenless-band-contiguous-resume.md)

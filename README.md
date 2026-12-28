@@ -125,3 +125,4 @@ An overlap can help quantify an offset, but the original series should retain de
 - [A screenless band sent record 44. Can the importer safely resume at 45?](docs/screenless-band-contiguous-resume.md)
 - [Which offline band record comes first after a wrap?](docs/offline-band-log-wrap-order.md)
 - [Where should an interrupted fitness band download resume?](docs/interrupted-band-download-checkpoint.md)
+- [Which screenless band row should a Health Connect deletion remove?](docs/health-connect-deletion-reverse-index.md)

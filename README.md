@@ -126,3 +126,4 @@ An overlap can help quantify an offset, but the original series should retain de
 - [Which offline band record comes first after a wrap?](docs/offline-band-log-wrap-order.md)
 - [Where should an interrupted fitness band download resume?](docs/interrupted-band-download-checkpoint.md)
 - [Which screenless band row should a Health Connect deletion remove?](docs/health-connect-deletion-reverse-index.md)
+- [Can complete wristband PPG windows verify cuffless blood pressure?](docs/wristband-ppg-window-coverage.md)

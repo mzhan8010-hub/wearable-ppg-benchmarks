@@ -127,3 +127,4 @@ An overlap can help quantify an offset, but the original series should retain de
 - [Where should an interrupted fitness band download resume?](docs/interrupted-band-download-checkpoint.md)
 - [Which screenless band row should a Health Connect deletion remove?](docs/health-connect-deletion-reverse-index.md)
 - [Can complete wristband PPG windows verify cuffless blood pressure?](docs/wristband-ppg-window-coverage.md)
+- [Two smart rings agree on 80% of sleep labels. Did any deep minutes match?](docs/smart-ring-deep-sleep-label-overlap.md)

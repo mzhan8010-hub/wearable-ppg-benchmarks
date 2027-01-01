@@ -129,3 +129,4 @@ An overlap can help quantify an offset, but the original series should retain de
 - [Can complete wristband PPG windows verify cuffless blood pressure?](docs/wristband-ppg-window-coverage.md)
 - [Two smart rings agree on 80% of sleep labels. Did any deep minutes match?](docs/smart-ring-deep-sleep-label-overlap.md)
 - [Why did a smart ring CSV attach an alarm to the wrong night?](docs/smart-ring-csv-alarm-night-key.md)
+- [Can a smart ring export tell you when three sleep flags first lined up?](docs/first-sleep-streak-from-bins-2027-01-01.md)
